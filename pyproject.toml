@@ -1,0 +1,9 @@
+[project]
+name = "quantagent"
+version = "0.1.0"
+description = "A small quant trading agent for learning (ML signal + LLM decision)."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
